@@ -1,0 +1,53 @@
+.custom-radio__label {
+    position: relative;
+    cursor: pointer;
+}
+
+.custom-radio__label::before {
+    height: 20px;
+    width: 20px;
+    border-radius: 50%;
+    border: 1px solid #ACB5BD;
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    content: "";
+    left: -30px;
+}
+
+.custom-radio__label:hover::before {
+    border-color: #3356D7;
+}
+
+.custom-radio__field:focus-visible+.custom-radio__label::before {
+    border-color: #A0B4FF;
+}
+
+.custom-radio__icon {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    left: -24px;
+    display: none;
+}
+
+.custom-radio__password {
+    color: #1E222E;
+}
+
+.custom-radio__forgot-data {
+    color: #1E222E;
+}
+
+.custom-radio__login {
+    color: #1E222E;
+}
+
+.custom-radio__field:checked+.custom-radio__label::before {
+    background-color: #1919EF;
+    border-color: #1919EF;
+}
+
+.custom-radio__field:checked+.custom-radio__label .custom-radio__icon {
+    display: block;
+}

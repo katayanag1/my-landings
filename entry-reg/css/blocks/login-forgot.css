@@ -1,0 +1,10 @@
+.login-forgot-link {
+    display: flex;
+    justify-content: center;
+    text-align: center;
+    color: #1E222E;
+}
+
+.login-forgot-link:hover {
+    color: #3356D7;
+}

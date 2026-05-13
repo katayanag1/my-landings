@@ -1,0 +1,37 @@
+.btn {
+    color: hsl(0, 0%, 100%);
+    padding: 14px;
+    border: none;
+    background-color: #476BF0;
+    width: 386px;
+    border-radius: 60px;
+    font-size: 16px;
+    line-height: 20px;
+    font-weight: 400;
+    cursor: pointer;
+}
+
+.btn--login {
+    margin-bottom: 25px;
+}
+
+.btn--forgot-data[disabled] {
+    background-color: #DBDFEB;
+    color: #777C9B;
+    pointer-events: none;
+}
+
+.btn--registration {
+    grid-column: 1 / span 2;
+    width: 386px;
+    margin-bottom: 25px;
+}
+
+.btn:hover {
+    background-color: #3356D7;
+}
+
+.btn:focus-visible {
+    outline: none;
+    background-color: #2143C1;
+}

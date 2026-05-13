@@ -1,0 +1,97 @@
+.registration__wrapper {
+    display: flex;
+    position: relative;
+    gap: 80px;
+    justify-content: center;
+    align-items: center;
+}
+
+.registration__title {
+    margin: 0 0 32px 0;
+    font-weight: 400;
+    font-size: 24px;
+    line-height: 28px;
+    color: #1E222E;
+}
+
+.registration__list {
+    margin: 0;
+    list-style-type: none;
+    counter-reset: num;
+    display: flex;
+    flex-direction: column;
+    gap: 32px;
+}
+
+.registration__item {
+    position: relative;
+    font-size: 16px;
+    line-height: 20px;
+    color: #1E222E;
+    margin: 0 0 0 0;
+    padding-left: 21px;
+}
+
+.registration__item::before {
+    content: counter(num);
+    counter-increment: num;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: absolute;
+    top: 0;
+    left: -40px;
+    width: 40px;
+    height: 40px;
+    background: #ffffff;
+    border-radius: 50%;
+    color: #4F6AE8;
+    text-align: center;
+    line-height: 28px;
+    font-size: 18px;
+}
+
+.registration__item {
+    display: flex;
+    align-items: center;
+    min-height: 40px;
+}
+
+.registration__right {
+    width: 500px;
+}
+
+.registration__btn {
+    position: absolute;
+    padding: 0;
+    border: none;
+    cursor: pointer;
+    background-color: #ffffff;
+    right: -1px;
+}
+
+.registration__captcha {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    gap: 11px;
+}
+
+.registration__btn-wrapper {
+    margin-top: 27px;
+    border: 1px solid #CDCFDE;
+    border-radius: 8px;
+    display: flex;
+    justify-content: center;
+    width: 188px;
+    height: 44px;
+}
+
+.registration__login {
+    text-align: center;
+    color: #476BF0;
+}
+
+.registration__login:hover {
+    color: #3356D7;
+}
